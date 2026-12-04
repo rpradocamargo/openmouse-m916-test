@@ -1,33 +1,36 @@
 {
-  "id": "/",
+  "id": "/openmouse-m916-test/",
   "name": "OpenMouse",
   "short_name": "OpenMouse",
   "description": "Manage supported gaming mice in one place — DPI, polling rate, battery, and sensor settings.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/openmouse-m916-test/",
+  "scope": "/openmouse-m916-test/",
   "display": "standalone",
   "background_color": "#09090b",
   "theme_color": "#09090b",
-  "categories": ["utilities", "productivity"],
+  "categories": [
+    "utilities",
+    "productivity"
+  ],
   "icons": [
     {
-      "src": "/favicon-32.png",
+      "src": "/openmouse-m916-test/favicon-32.png",
       "sizes": "32x32",
       "type": "image/png"
     },
     {
-      "src": "/apple-touch-icon.png",
+      "src": "/openmouse-m916-test/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "/icon-512.png",
+      "src": "/openmouse-m916-test/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512-maskable.png",
+      "src": "/openmouse-m916-test/icon-512-maskable.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
