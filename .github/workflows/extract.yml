@@ -14,6 +14,7 @@ jobs:
       - name: Extract zip
         run: |
           set -e
+          if [ -f m916-test-build-v3.zip ]; then mv m916-test-build-v3.zip m916-test-build.zip; fi
           if [ ! -f m916-test-build.zip ]; then echo "zip not found, nothing to do"; exit 0; fi
           mkdir -p /tmp/extracted
           unzip -o m916-test-build.zip -d /tmp/extracted
